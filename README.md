@@ -2,7 +2,7 @@
 
 ## Project info
 
-**URL**: https://tharepy.dev/projects/REPLACE_WITH_PROJECT_ID
+**URL**: https://therapy-site-redesign.netlify.app/
 
 ## How can I edit this code?
 
